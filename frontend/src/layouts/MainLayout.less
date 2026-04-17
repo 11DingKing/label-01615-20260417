@@ -1,0 +1,151 @@
+.main-layout {
+  height: 100vh;
+
+  .main-sider {
+    background: linear-gradient(180deg, #0c1322 0%, #152033 50%, #0f1a2e 100%) !important;
+    box-shadow: 2px 0 8px rgba(0, 0, 0, 0.15);
+    overflow-y: auto;
+    overflow-x: hidden;
+
+    .logo {
+      height: 64px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      color: #22d3ee;
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: 3px;
+      background: rgba(0, 0, 0, 0.15);
+      border-bottom: 1px solid rgba(34, 211, 238, 0.1);
+      margin-bottom: 4px;
+      white-space: nowrap;
+      overflow: hidden;
+    }
+
+    :global {
+      .ant-menu-dark {
+        background: transparent !important;
+      }
+
+      .ant-menu-dark .ant-menu-item {
+        margin: 4px 8px;
+        border-radius: 8px;
+        height: 44px;
+        line-height: 44px;
+        color: #94a3b8;
+        transition: all 0.25s ease;
+
+        &:hover {
+          color: #e2e8f0 !important;
+          background: rgba(34, 211, 238, 0.08) !important;
+        }
+      }
+
+      .ant-menu-dark .ant-menu-item-selected {
+        background: linear-gradient(135deg, rgba(8, 145, 178, 0.3), rgba(6, 182, 212, 0.15)) !important;
+        color: #22d3ee !important;
+        font-weight: 500;
+        box-shadow: 0 0 12px rgba(8, 145, 178, 0.15);
+      }
+
+      .ant-menu-dark .ant-menu-submenu-title {
+        margin: 4px 8px;
+        border-radius: 8px;
+        height: 44px;
+        line-height: 44px;
+        color: #94a3b8;
+        transition: all 0.25s ease;
+
+        &:hover {
+          color: #e2e8f0 !important;
+          background: rgba(34, 211, 238, 0.08) !important;
+        }
+      }
+
+      .ant-menu-dark .ant-menu-submenu-open > .ant-menu-submenu-title {
+        color: #cbd5e1;
+      }
+
+      .ant-menu-dark .ant-menu-sub {
+        background: rgba(0, 0, 0, 0.12) !important;
+        border-radius: 8px;
+        margin: 0 8px;
+        padding: 4px 0;
+      }
+
+      .ant-menu-dark .ant-menu-sub .ant-menu-item {
+        margin: 2px 4px;
+        padding-left: 24px !important;
+        height: 40px;
+        line-height: 40px;
+      }
+
+      // 展开箭头颜色
+      .ant-menu-dark .ant-menu-submenu-arrow {
+        color: #64748b;
+      }
+
+      .ant-menu-dark .ant-menu-submenu-open > .ant-menu-submenu-title > .ant-menu-submenu-arrow {
+        color: #22d3ee;
+      }
+
+      // 底部折叠按钮
+      .ant-layout-sider-trigger {
+        background: rgba(0, 0, 0, 0.2) !important;
+        border-top: 1px solid rgba(255, 255, 255, 0.05);
+        color: #64748b;
+        height: 48px;
+        line-height: 48px;
+        transition: all 0.25s ease;
+
+        &:hover {
+          color: #22d3ee;
+          background: rgba(0, 0, 0, 0.3) !important;
+        }
+      }
+
+      // 图标样式
+      .ant-menu-item .anticon,
+      .ant-menu-submenu-title .anticon {
+        font-size: 16px;
+      }
+    }
+  }
+
+  .main-header {
+    background: #fff;
+    padding: 0 24px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
+    height: 56px;
+    line-height: 56px;
+    z-index: 10;
+
+    .header-right {
+      .user-info {
+        cursor: pointer;
+        color: #475569;
+        font-size: 14px;
+        padding: 4px 12px;
+        border-radius: 6px;
+        transition: all 0.2s;
+        &:hover {
+          color: #0891b2;
+          background: rgba(8, 145, 178, 0.06);
+        }
+      }
+    }
+  }
+
+  .main-content {
+    margin: 0;
+    padding: 16px;
+    overflow: auto;
+    background: #f0f2f5;
+    flex: 1;
+  }
+}
